@@ -1,0 +1,41 @@
+Copyright (c) 2026 Doğan C. Arşiray. All rights reserved.
+
+This repository distributes a compiled binary ("the Software") for use with the
+Waldorf STVC synthesizer.
+
+1. PERMITTED USE
+   You may download and run the Software free of charge, for personal or
+   commercial music production.
+
+2. NO SOURCE CODE
+   No source code is provided, published or licensed under this repository.
+   The Software is proprietary. You may not reverse engineer, decompile or
+   disassemble it, except to the extent such restriction is prohibited by
+   applicable law.
+
+3. NO REDISTRIBUTION
+   You may not redistribute, sublicense, sell or host the Software or any
+   modified copy of it. Share the official download link instead.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+5. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+   IN THE SOFTWARE. This includes, without limitation, any loss of patch data
+   or damage to connected hardware.
+
+6. THIRD-PARTY COMPONENTS
+   The Software is built with the JUCE framework, used under its own license.
+   It contains no Waldorf code or firmware.
+
+7. TRADEMARKS
+   Waldorf and STVC are trademarks of Waldorf Music GmbH. This Software is an
+   independent, unofficial tool and is not affiliated with, endorsed by or
+   supported by Waldorf Music GmbH.
+
+Contact the author for any use not covered above.
